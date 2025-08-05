@@ -1,0 +1,18 @@
+[
+  {
+    "id": "0422a274-f61e-4152-b657-e88aa2c84980",
+    "name": "Pecious",
+    "role": "Student",
+    "gender": "Female",
+    "age": "20",
+    "isMarried": true
+  },
+  {
+    "id": "6ea5c6d3-ef4d-43b2-b0ba-903f45c91e47",
+    "name": "Chisom Mbagwu",
+    "role": "Student",
+    "gender": "Female",
+    "age": "16",
+    "isMarried": true
+  }
+]
